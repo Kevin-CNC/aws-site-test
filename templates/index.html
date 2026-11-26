@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A cheerful template for your next SaaS idea.">
+  <title>Mostly — SaaS template</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'DM Sans', sans-serif; }
+    h1, h2, h3, .display { font-family: 'Space Grotesk', sans-serif; }
+  </style>
+</head>
+<body class="bg-[#f5f6ef] text-[#20251d] antialiased">
+  <header class="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 lg:px-10">
+    <a href="#top" class="display flex items-center gap-2 text-xl font-bold tracking-tight" aria-label="Mostly home">
+      <span class="grid h-8 w-8 place-items-center rounded-xl bg-[#d6f36a] text-sm">m</span> mostly
+    </a>
+    <nav class="hidden items-center gap-8 text-sm font-medium text-[#62675d] md:flex" aria-label="Main navigation">
+      <a class="hover:text-[#20251d]" href="#how">How it works</a>
+      <a class="hover:text-[#20251d]" href="#pricing">Pricing</a>
+      <a class="hover:text-[#20251d]" href="#about">About</a>
+    </nav>
+    <a href="#start" class="rounded-full bg-[#20251d] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#394133] focus:outline-none focus:ring-2 focus:ring-[#20251d] focus:ring-offset-2">Get started</a>
+  </header>
+
+  <main id="top">
+    <section class="mx-auto grid max-w-7xl items-center gap-14 px-6 pb-20 pt-14 lg:grid-cols-[1.05fr_.95fr] lg:px-10 lg:pb-28 lg:pt-20">
+      <div class="max-w-2xl">
+        <p class="mb-6 inline-flex items-center gap-2 rounded-full border border-[#d8ddce] bg-white/70 px-4 py-2 text-sm font-medium text-[#50574a]"><span class="h-2 w-2 rounded-full bg-[#85aa2d]"></span> A calmer way to get things done</p>
+        <h1 class="display text-5xl font-semibold leading-[1.04] tracking-[-.055em] sm:text-6xl lg:text-7xl">Your work,<br>minus the <span class="relative inline-block">spreadsheet<span class="absolute -bottom-1 left-0 -z-10 h-4 w-full -rotate-1 rounded-full bg-[#d6f36a]"></span></span></h1>
+        <p class="mt-7 max-w-lg text-lg leading-8 text-[#62675d]">Mostly brings your team, tasks, and “who’s doing that?” into one tidy place. Look organized without becoming the person who loves spreadsheets.</p>
+        <div id="start" class="mt-9 flex flex-col gap-3 sm:flex-row">
+          <a href="#pricing" class="inline-flex items-center justify-center rounded-full bg-[#20251d] px-7 py-4 font-semibold text-white transition hover:bg-[#394133] focus:outline-none focus:ring-2 focus:ring-[#20251d] focus:ring-offset-2">Try it free <span class="ml-2" aria-hidden="true">↗</span></a>
+          <a href="#how" class="inline-flex items-center justify-center rounded-full border border-[#ccd2c1] bg-white/60 px-7 py-4 font-semibold text-[#30372b] transition hover:bg-white focus:outline-none focus:ring-2 focus:ring-[#20251d] focus:ring-offset-2">See how it works</a>
+        </div>
+        <p class="mt-4 text-sm text-[#74796f]">Free to try. No meeting required to cancel.</p>
+      </div>
+
+      <div class="relative mx-auto w-full max-w-xl">
+        <div class="absolute -right-3 -top-6 z-10 rotate-6 rounded-2xl bg-[#d6f36a] px-4 py-3 text-sm font-semibold shadow-sm sm:right-0">Look at you, organized.</div>
+        <div class="rounded-[2rem] border border-[#e0e4d8] bg-white p-4 shadow-[0_28px_80px_-38px_rgba(32,37,29,.35)] sm:p-6">
+          <div class="flex items-center justify-between border-b border-[#edf0e8] pb-5">
+            <div><p class="text-sm font-medium text-[#83887e]">Tuesday, mostly</p><h2 class="display mt-1 text-xl font-semibold">Team overview</h2></div>
+            <div class="flex -space-x-2" aria-label="Three teammates"><span class="grid h-9 w-9 place-items-center rounded-full border-2 border-white bg-[#e8b8a0] text-xs font-bold">AL</span><span class="grid h-9 w-9 place-items-center rounded-full border-2 border-white bg-[#c6d4ee] text-xs font-bold">JM</span><span class="grid h-9 w-9 place-items-center rounded-full border-2 border-white bg-[#e8d78f] text-xs font-bold">+2</span></div>
+          </div>
+          <div class="mt-5 rounded-2xl bg-[#f5f6ef] p-4 sm:p-5">
+            <div class="flex items-start justify-between gap-4"><div><p class="text-sm text-[#74796f]">This week</p><p class="display mt-1 text-3xl font-semibold tracking-tight">A reasonable amount</p></div><span class="rounded-full bg-[#e3f2bd] px-3 py-1.5 text-xs font-semibold text-[#516a21]">On track-ish</span></div>
+            <div class="mt-5 flex h-20 items-end gap-2" aria-label="Weekly workload visualization"><span class="h-9 flex-1 rounded-t-lg bg-[#c7d0b4]"></span><span class="h-14 flex-1 rounded-t-lg bg-[#aebc94]"></span><span class="h-11 flex-1 rounded-t-lg bg-[#d6f36a]"></span><span class="h-16 flex-1 rounded-t-lg bg-[#aebc94]"></span><span class="h-12 flex-1 rounded-t-lg bg-[#c7d0b4]"></span><span class="h-8 flex-1 rounded-t-lg bg-[#d6f36a]"></span><span class="h-10 flex-1 rounded-t-lg bg-[#c7d0b4]"></span></div>
+            <div class="mt-2 flex justify-between text-xs text-[#8b9085]"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+          </div>
+          <div class="mt-5 space-y-3">
+            <div class="flex items-center gap-3 rounded-xl border border-[#edf0e8] p-3"><span class="grid h-9 w-9 place-items-center rounded-xl bg-[#e5edda] text-lg" aria-hidden="true">✓</span><div class="min-w-0 flex-1"><p class="truncate text-sm font-semibold">Ship the thing</p><p class="text-xs text-[#83887e]">Marketing · today</p></div><span class="rounded-full bg-[#f3e9d6] px-2.5 py-1 text-xs font-medium text-[#866c3d]">In progress</span></div>
+            <div class="flex items-center gap-3 rounded-xl border border-[#edf0e8] p-3"><span class="grid h-9 w-9 place-items-center rounded-xl bg-[#e7eafb] text-lg" aria-hidden="true">✳</span><div class="min-w-0 flex-1"><p class="truncate text-sm font-semibold">Decide what “done” means</p><p class="text-xs text-[#83887e]">Product · tomorrow</p></div><span class="rounded-full bg-[#e3f2bd] px-2.5 py-1 text-xs font-medium text-[#516a21]">Ready</span></div>
+          </div>
+        </div>
+        <p class="mt-4 text-center text-xs text-[#858a7e]">A sample dashboard. Your real work may contain more tabs.</p>
+      </div>
+    </section>
+
+    <section id="how" class="border-y border-[#e3e6dd] bg-white/50">
+      <div class="mx-auto grid max-w-7xl gap-8 px-6 py-14 sm:grid-cols-3 lg:px-10">
+        <div><p class="display text-lg font-semibold">Everything has a place</p><p class="mt-2 leading-7 text-[#6c7167]">Projects, notes, and tasks. Together at last, like a very small reunion.</p></div>
+        <div><p class="display text-lg font-semibold">Progress makes sense</p><p class="mt-2 leading-7 text-[#6c7167]">See what’s moving and what needs a nudge. No detective board required.</p></div>
+        <div><p class="display text-lg font-semibold">Your team stays in sync</p><p class="mt-2 leading-7 text-[#6c7167]">Clear owners and next steps. “I thought you had it” becomes folklore.</p></div>
+      </div>
+    </section>
+
+    <section id="pricing" class="mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 px-6 py-16 sm:flex-row sm:items-center lg:px-10 lg:py-20">
+      <div><h2 class="display text-3xl font-semibold tracking-tight sm:text-4xl">Small team? Big plans?</h2><p class="mt-3 max-w-xl leading-7 text-[#6c7167]">Start with the basics. Add the bells and whistles when you know which bell you need.</p></div>
+      <a href="#start" class="shrink-0 rounded-full bg-[#d6f36a] px-6 py-4 font-semibold transition hover:bg-[#c8e85a] focus:outline-none focus:ring-2 focus:ring-[#20251d] focus:ring-offset-2">Make work less weird <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer id="about" class="border-t border-[#e3e6dd] px-6 py-7 lg:px-10">
+    <div class="mx-auto flex max-w-7xl flex-col justify-between gap-3 text-sm text-[#74796f] sm:flex-row"><span>© 2025 Mostly. Mostly doing our best.</span><span>Made for work that could use fewer tabs.</span></div>
+  </footer>
+</body>
+</html>
