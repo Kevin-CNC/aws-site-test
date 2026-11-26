@@ -12,10 +12,16 @@
   <style>
     body { font-family: 'DM Sans', sans-serif; }
     h1, h2, h3, .display { font-family: 'Space Grotesk', sans-serif; }
+    @keyframes fade-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    .fade-in { animation: fade-in 700ms cubic-bezier(.2,.7,.2,1) both; }
+    .fade-in-late { animation: fade-in 850ms 140ms cubic-bezier(.2,.7,.2,1) both; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
   </style>
 </head>
 <body class="bg-[#f5f6ef] text-[#20251d] antialiased">
-  <header class="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 lg:px-10">
+  <header class="fade-in mx-auto flex max-w-7xl items-center justify-between px-6 py-6 lg:px-10">
     <a href="#top" class="display flex items-center gap-2 text-xl font-bold tracking-tight" aria-label="Mostly home">
       <span class="grid h-8 w-8 place-items-center rounded-xl bg-[#d6f36a] text-sm">m</span> mostly
     </a>
@@ -24,23 +30,22 @@
       <a class="hover:text-[#20251d]" href="#pricing">Pricing</a>
       <a class="hover:text-[#20251d]" href="#about">About</a>
     </nav>
-    <a href="#start" class="rounded-full bg-[#20251d] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#394133] focus:outline-none focus:ring-2 focus:ring-[#20251d] focus:ring-offset-2">Get started</a>
+    <a href="#start" class="rounded-full bg-[#20251d] px-5 py-3 text-sm font-semibold text-white transition duration-300 hover:bg-[#394133] focus:outline-none focus:ring-2 focus:ring-[#20251d] focus:ring-offset-2">Get started</a>
   </header>
 
   <main id="top">
     <section class="mx-auto grid max-w-7xl items-center gap-14 px-6 pb-20 pt-14 lg:grid-cols-[1.05fr_.95fr] lg:px-10 lg:pb-28 lg:pt-20">
-      <div class="max-w-2xl">
-        <p class="mb-6 inline-flex items-center gap-2 rounded-full border border-[#d8ddce] bg-white/70 px-4 py-2 text-sm font-medium text-[#50574a]"><span class="h-2 w-2 rounded-full bg-[#85aa2d]"></span> A calmer way to get things done</p>
+      <div class="max-w-2xl fade-in">
         <h1 class="display text-5xl font-semibold leading-[1.04] tracking-[-.055em] sm:text-6xl lg:text-7xl">Your work,<br>minus the <span class="relative inline-block">spreadsheet<span class="absolute -bottom-1 left-0 -z-10 h-4 w-full -rotate-1 rounded-full bg-[#d6f36a]"></span></span></h1>
         <p class="mt-7 max-w-lg text-lg leading-8 text-[#62675d]">Mostly brings your team, tasks, and “who’s doing that?” into one tidy place. Look organized without becoming the person who loves spreadsheets.</p>
         <div id="start" class="mt-9 flex flex-col gap-3 sm:flex-row">
-          <a href="#pricing" class="inline-flex items-center justify-center rounded-full bg-[#20251d] px-7 py-4 font-semibold text-white transition hover:bg-[#394133] focus:outline-none focus:ring-2 focus:ring-[#20251d] focus:ring-offset-2">Try it free <span class="ml-2" aria-hidden="true">↗</span></a>
-          <a href="#how" class="inline-flex items-center justify-center rounded-full border border-[#ccd2c1] bg-white/60 px-7 py-4 font-semibold text-[#30372b] transition hover:bg-white focus:outline-none focus:ring-2 focus:ring-[#20251d] focus:ring-offset-2">See how it works</a>
+          <a href="#pricing" class="inline-flex items-center justify-center rounded-full bg-[#20251d] px-7 py-4 font-semibold text-white transition duration-300 hover:bg-[#394133] focus:outline-none focus:ring-2 focus:ring-[#20251d] focus:ring-offset-2">Try it free <span class="ml-2" aria-hidden="true">↗</span></a>
+          <a href="#how" class="inline-flex items-center justify-center rounded-full border border-[#ccd2c1] bg-white/60 px-7 py-4 font-semibold text-[#30372b] transition duration-300 hover:bg-white focus:outline-none focus:ring-2 focus:ring-[#20251d] focus:ring-offset-2">See how it works</a>
         </div>
         <p class="mt-4 text-sm text-[#74796f]">Free to try. No meeting required to cancel.</p>
       </div>
 
-      <div class="relative mx-auto w-full max-w-xl">
+      <div class="relative mx-auto w-full max-w-xl fade-in-late">
         <div class="absolute -right-3 -top-6 z-10 rotate-6 rounded-2xl bg-[#d6f36a] px-4 py-3 text-sm font-semibold shadow-sm sm:right-0">Look at you, organized.</div>
         <div class="rounded-[2rem] border border-[#e0e4d8] bg-white p-4 shadow-[0_28px_80px_-38px_rgba(32,37,29,.35)] sm:p-6">
           <div class="flex items-center justify-between border-b border-[#edf0e8] pb-5">
@@ -71,7 +76,7 @@
 
     <section id="pricing" class="mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 px-6 py-16 sm:flex-row sm:items-center lg:px-10 lg:py-20">
       <div><h2 class="display text-3xl font-semibold tracking-tight sm:text-4xl">Small team? Big plans?</h2><p class="mt-3 max-w-xl leading-7 text-[#6c7167]">Start with the basics. Add the bells and whistles when you know which bell you need.</p></div>
-      <a href="#start" class="shrink-0 rounded-full bg-[#d6f36a] px-6 py-4 font-semibold transition hover:bg-[#c8e85a] focus:outline-none focus:ring-2 focus:ring-[#20251d] focus:ring-offset-2">Make work less weird <span aria-hidden="true">↗</span></a>
+      <a href="#start" class="shrink-0 rounded-full bg-[#d6f36a] px-6 py-4 font-semibold transition duration-300 hover:bg-[#c8e85a] focus:outline-none focus:ring-2 focus:ring-[#20251d] focus:ring-offset-2">Make work less weird <span aria-hidden="true">↗</span></a>
     </section>
   </main>
 

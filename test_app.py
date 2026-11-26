@@ -12,6 +12,9 @@ class HomePageTest(unittest.TestCase):
         self.assertIn(b"minus the", response.data)
         self.assertIn(b"spreadsheet", response.data)
         self.assertIn(b"https://cdn.tailwindcss.com", response.data)
+        self.assertNotIn(b"A calmer way to get things done", response.data)
+        self.assertIn(b"prefers-reduced-motion", response.data)
+        self.assertIn(b"fade-in", response.data)
 
 
 if __name__ == "__main__":
